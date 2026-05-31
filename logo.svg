@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Roof Runner logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f6f9d"/>
+      <stop offset="100%" stop-color="#274967"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff6f5a"/>
+      <stop offset="100%" stop-color="#bf2d23"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="56" y="350" width="400" height="48" rx="16" fill="#d4deeb" opacity="0.95"/>
+  <path d="M72 300 L190 210 L278 258 L392 152 L440 196 L312 326 L252 286 L146 372 Z" fill="#dce8f6" opacity="0.85"/>
+  <path d="M164 179 L216 157 L236 204 L270 242 L284 296 L238 310 L204 262 L186 222 Z" fill="url(#accent)"/>
+  <circle cx="196" cy="138" r="24" fill="#f4c7a8"/>
+  <path d="M186 120 C194 103,210 102,220 116 C208 123,198 127,186 120 Z" fill="#8a5b36"/>
+  <path d="M290 310 L354 252 L389 286 L322 347 Z" fill="#7be08c" opacity="0.9"/>
+  <rect x="74" y="78" width="198" height="44" rx="10" fill="#e8f1ff" opacity="0.95"/>
+  <text x="94" y="108" font-size="34" font-weight="800" font-family="Exo 2, Segoe UI, sans-serif" fill="#233b59">ROOF RUNNER</text>
+</svg>

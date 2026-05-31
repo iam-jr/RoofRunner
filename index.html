@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Roof Runner 3D</title>
+  <meta name="theme-color" content="#2f567f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Roof Runner" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="apple-touch-icon" href="./logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="game-canvas" aria-label="3D rooftop game"></canvas>
+
+  <div id="brand" class="panel glass" aria-label="App logo">
+    <img src="./logo.svg" alt="Roof Runner logo" />
+    <div>
+      <h2>Roof Runner</h2>
+      <p>Urban Parkour</p>
+    </div>
+  </div>
+
+  <div id="hud" class="panel glass">
+    <div class="hud-row">
+      <div class="chip icon">🎵</div>
+      <div class="chip energy"><span class="bolt">⚡</span><span id="energy">3</span></div>
+    </div>
+    <div class="hud-row">
+      <div class="chip time" id="time">00:00.0</div>
+    </div>
+  </div>
+
+  <div id="top-right" class="panel">
+    <button id="reset-btn" class="circle small glass" title="Reset">↻</button>
+    <button id="pause-btn" class="circle small glass" title="Pause">⏸</button>
+  </div>
+
+  <div id="left-controls" class="panel">
+    <div id="joystick" class="joystick glass" aria-label="Movement joystick">
+      <div id="stick" class="stick"></div>
+      <div class="arrow up">▲</div>
+      <div class="arrow down">▼</div>
+      <div class="arrow left">◀</div>
+      <div class="arrow right">▶</div>
+    </div>
+  </div>
+
+  <div id="right-controls" class="panel">
+    <button id="sprint-btn" class="circle action sprint" title="Sprint">🏃</button>
+    <button id="jump-btn" class="circle action jump" title="Jump">⤴</button>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-card glass">
+      <h1>Roof Runner</h1>
+      <p id="overlay-text">Paused</p>
+      <button id="resume-btn" class="resume">Resume</button>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
