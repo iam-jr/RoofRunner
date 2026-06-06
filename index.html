@@ -29,7 +29,7 @@
 
   <div id="hud" class="panel glass">
     <div class="hud-row">
-      <div class="chip icon">🎵</div>
+      <button id="music-btn" class="chip icon" title="Toggle music">🎵</button>
       <div class="chip energy"><span class="bolt">⚡</span><span id="energy">3</span></div>
     </div>
     <div class="hud-row">
@@ -65,6 +65,7 @@
     </div>
   </div>
 
+  <audio id="radio" src="https://ice6.somafm.com/groovesalad-128-mp3" preload="none" crossorigin="anonymous"></audio>
   <script type="module" src="./main.js"></script>
 </body>
 </html>
